@@ -1,0 +1,3151 @@
+﻿model,y_true,y_pred,y_true_name,y_pred_name
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,1,Normal,Bed Exit
+LSTM,0,1,Normal,Bed Exit
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,1,Normal,Bed Exit
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,3,1,Fall,Bed Exit
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,2,Fall,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,0,Fall,Normal
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,0,2,Normal,Wandering
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,0,Bed Exit,Normal
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,1,Fall,Bed Exit
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,3,0,Fall,Normal
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,0,Wandering,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,0,Fall,Normal
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,2,Bed Exit,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,3,Wandering,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,0,0,Normal,Normal
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,1,Wandering,Bed Exit
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,3,Normal,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,3,Bed Exit,Fall
+LSTM,1,1,Bed Exit,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,1,Normal,Bed Exit
+LSTM,0,1,Normal,Bed Exit
+LSTM,0,1,Normal,Bed Exit
+LSTM,1,0,Bed Exit,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,0,Normal,Normal
+LSTM,1,0,Bed Exit,Normal
+LSTM,2,1,Wandering,Bed Exit
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,0,2,Normal,Wandering
+LSTM,0,2,Normal,Wandering
+LSTM,1,2,Bed Exit,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,3,3,Fall,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,3,Wandering,Fall
+LSTM,2,3,Wandering,Fall
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+LSTM,2,2,Wandering,Wandering
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,0,Fall,Normal
+ST-GCN,3,0,Fall,Normal
+ST-GCN,3,0,Fall,Normal
+ST-GCN,3,0,Fall,Normal
+ST-GCN,3,0,Fall,Normal
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,0,Fall,Normal
+ST-GCN,3,0,Fall,Normal
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,2,0,Wandering,Normal
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,0,Normal,Normal
+ST-GCN,0,0,Normal,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,2,0,Wandering,Normal
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,0,Normal,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,0,Normal,Normal
+ST-GCN,0,0,Normal,Normal
+ST-GCN,0,0,Normal,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,1,0,Bed Exit,Normal
+ST-GCN,2,0,Wandering,Normal
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,3,2,Fall,Wandering
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,0,0,Normal,Normal
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,0,1,Normal,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,1,1,Bed Exit,Bed Exit
+ST-GCN,3,1,Fall,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,2,1,Wandering,Bed Exit
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,3,Normal,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,1,3,Bed Exit,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,0,2,Normal,Wandering
+ST-GCN,1,2,Bed Exit,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,3,3,Fall,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,2,Wandering,Wandering
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+ST-GCN,2,3,Wandering,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,0,Bed Exit,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,2,Normal,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,3,Normal,Fall
+Transformer,0,3,Normal,Fall
+Transformer,1,3,Bed Exit,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,1,Fall,Bed Exit
+Transformer,3,1,Fall,Bed Exit
+Transformer,1,3,Bed Exit,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,0,Fall,Normal
+Transformer,3,0,Fall,Normal
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,2,Normal,Wandering
+Transformer,0,2,Normal,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,1,Fall,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,3,Normal,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,0,Wandering,Normal
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,0,Bed Exit,Normal
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,0,1,Normal,Bed Exit
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,3,Normal,Fall
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,3,1,Fall,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,2,Fall,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,0,Wandering,Normal
+Transformer,2,0,Wandering,Normal
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,3,Bed Exit,Fall
+Transformer,1,3,Bed Exit,Fall
+Transformer,1,2,Bed Exit,Wandering
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,0,Normal,Normal
+Transformer,0,0,Normal,Normal
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,3,Wandering,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,0,2,Normal,Wandering
+Transformer,0,1,Normal,Bed Exit
+Transformer,1,1,Bed Exit,Bed Exit
+Transformer,2,1,Wandering,Bed Exit
+Transformer,2,2,Wandering,Wandering
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,3,3,Fall,Fall
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering
+Transformer,2,2,Wandering,Wandering

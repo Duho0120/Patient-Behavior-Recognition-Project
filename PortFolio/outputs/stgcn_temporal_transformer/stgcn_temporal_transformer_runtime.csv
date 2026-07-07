@@ -1,0 +1,2 @@
+﻿model,total_parameters,trainable_parameters,latency_ms_per_window,windows_per_second
+Residual ST-GCN + Temporal Transformer,275941,275941,0.276875155941525,3611.736114782347

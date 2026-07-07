@@ -1,0 +1,47 @@
+{
+  "experiment_name": "V00_upgrade_model_comparison",
+  "stage": "baseline_before_improvement",
+  "created_at": "2026-07-01T08:55:05",
+  "notebook": "PortFolio/Other_Models/V00_upgrade_model_comparison.ipynb",
+  "input_description": "Raw 51 skeleton features: 17 COCO joints x (x, y, confidence)",
+  "window_size": 30,
+  "step_size": 5,
+  "num_epochs": 20,
+  "num_classes": 4,
+  "class_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "label_names": {
+    "0": "Normal",
+    "1": "Bed Exit",
+    "2": "Wandering",
+    "3": "Fall"
+  },
+  "model_order": [
+    "TCN",
+    "CTR-GCN",
+    "SkateFormer"
+  ],
+  "data_dirs": [
+    "..\\..\\skeleton_data_fall_C3",
+    "..\\..\\skeleton_data_normal_C3"
+  ],
+  "excluded_methods": [
+    "dynamic handcrafted features",
+    "ROI features",
+    "augmentation",
+    "LDAM or focal loss",
+    "auxiliary heads"
+  ],
+  "saved_files": {
+    "summary_wide": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\upgrade_model_comparison_summary.csv",
+    "portfolio_metrics_wide": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\baseline_portfolio_metrics_wide.csv",
+    "class_f1_long": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\baseline_class_f1_long.csv",
+    "overall_metrics_long": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\baseline_overall_metrics_long.csv",
+    "training_history": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\baseline_training_history.csv",
+    "predictions": "..\\..\\PortFolio\\Other_Models\\outputs\\upgrade_model_comparison\\baseline_predictions.csv"
+  }
+}

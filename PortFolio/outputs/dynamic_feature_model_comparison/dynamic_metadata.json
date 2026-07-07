@@ -1,0 +1,66 @@
+{
+  "experiment_name": "V01_dynamic_feature_model_comparison",
+  "stage": "physical_dynamic_feature_improvement_after_v00",
+  "created_at": "2026-06-06T02:49:00",
+  "notebook": "PortFolio/V01_dynamic_feature_model_comparison.ipynb",
+  "baseline_reference": "PortFolio/outputs/baseline_model_comparison",
+  "input_description": "Raw 51 skeleton features plus 50 handcrafted dynamic/physical features, total 101 features",
+  "raw_feature_dim": 51,
+  "dynamic_feature_dim": 50,
+  "input_dim": 101,
+  "window_size": 30,
+  "step_size": 5,
+  "num_epochs": 20,
+  "num_classes": 4,
+  "class_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "label_names": {
+    "0": "Normal",
+    "1": "Bed Exit",
+    "2": "Wandering",
+    "3": "Fall"
+  },
+  "model_order": [
+    "LSTM",
+    "ST-GCN",
+    "Transformer"
+  ],
+  "data_dirs": [
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C1",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C2",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C3",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C4",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_normal_C3"
+  ],
+  "included_features": [
+    "raw 17-joint x/y/confidence coordinates",
+    "per-joint frame-to-frame velocity",
+    "center-of-mass movement",
+    "pose aspect ratio",
+    "average joint speed",
+    "trunk, elbow, knee angles",
+    "angular velocities"
+  ],
+  "excluded_methods": [
+    "ROI features",
+    "augmentation",
+    "LDAM or focal loss",
+    "auxiliary heads"
+  ],
+  "saved_files": {
+    "summary_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_feature_model_comparison_summary.csv",
+    "portfolio_metrics_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_portfolio_metrics_wide.csv",
+    "class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_class_f1_long.csv",
+    "overall_metrics_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_overall_metrics_long.csv",
+    "training_history": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_training_history.csv",
+    "predictions": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\dynamic_predictions.csv",
+    "comparison_class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\comparison_v00_v01_class_f1_long.csv",
+    "comparison_overall_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\comparison_v00_v01_overall_long.csv",
+    "comparison_metric_deltas": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\comparison_v00_v01_metric_deltas.csv",
+    "figure_dir": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\dynamic_feature_model_comparison\\figures"
+  }
+}

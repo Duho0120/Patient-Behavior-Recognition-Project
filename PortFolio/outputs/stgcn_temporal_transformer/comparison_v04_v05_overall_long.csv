@@ -1,0 +1,5 @@
+﻿stage,metric,score
+V04 Transformer,Accuracy,0.8904761904761904
+V04 Transformer,Macro F1,0.8228464695110498
+V05 Residual ST-GCN + Temporal Transformer,Accuracy,0.8552380952380952
+V05 Residual ST-GCN + Temporal Transformer,Macro F1,0.7698946533256932

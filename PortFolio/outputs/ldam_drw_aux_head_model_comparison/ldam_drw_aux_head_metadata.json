@@ -1,0 +1,25 @@
+{
+  "experiment_name": "V03_ROI_LDAM_DRW_Aux_Head_model_comparison",
+  "stage": "roi_121_ldam_drw_aux_head_after_v02_aux_head",
+  "created_at": "2026-06-06T05:04:15",
+  "notebook": "PortFolio/V03_LDAM_DRW_model_comparison.ipynb",
+  "source_notebook": "Notebooks/V06_Augmented_Method_4.ipynb",
+  "baseline_reference": "PortFolio/outputs/aux_head_model_comparison",
+  "input_description": "Method 4 121-feature Transformer pipeline with ROI features, LDAM-DRW, and Bed Exit-vs-Wandering auxiliary head",
+  "input_dim": 121,
+  "window_size": 30,
+  "step_size": 5,
+  "num_epochs": 35,
+  "best_bed_exit_threshold": 0.36,
+  "saved_files": {
+    "summary_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_model_comparison_summary.csv",
+    "portfolio_metrics_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_portfolio_metrics_wide.csv",
+    "class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_class_f1_long.csv",
+    "overall_metrics_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_overall_metrics_long.csv",
+    "training_history": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_training_history.csv",
+    "threshold_sweep": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_threshold_sweep.csv",
+    "predictions": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_predictions.csv",
+    "metadata": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\ldam_drw_aux_head_metadata.json",
+    "figure_dir": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_aux_head_model_comparison\\figures"
+  }
+}

@@ -1,0 +1,5 @@
+﻿stage,model,class,f1_score
+V04 Final 127 + ROI/COM/Lean,Transformer,Normal(0),0.8153846153846154
+V04 Final 127 + ROI/COM/Lean,Transformer,Bed Exit(1),0.74235807860262
+V04 Final 127 + ROI/COM/Lean,Transformer,Wandering(2),0.8362919132149902
+V04 Final 127 + ROI/COM/Lean,Transformer,Fall(3),0.9578606158833063

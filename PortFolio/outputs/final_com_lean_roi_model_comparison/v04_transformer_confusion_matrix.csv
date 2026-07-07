@@ -1,0 +1,5 @@
+﻿,Normal(0),Bed Exit(1),Wandering(2),Fall(3)
+Normal(0),53,5,4,6
+Bed Exit(1),5,90,16,1
+Wandering(2),3,21,206,24
+Fall(3),11,3,11,591

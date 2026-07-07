@@ -1,0 +1,5 @@
+﻿stage,model,class,f1_score
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Normal(0),0.6993006993006993
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Bed Exit(1),0.7459016393442623
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Wandering(2),0.791578947368421
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Fall(3),0.9418416801292407

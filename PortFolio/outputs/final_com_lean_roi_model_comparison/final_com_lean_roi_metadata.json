@@ -1,0 +1,31 @@
+{
+  "experiment_name": "V04_Final_COM_Lean_ROI_model_comparison",
+  "stage": "final_com_lean_roi_after_v02_ldam_drw",
+  "created_at": "2026-06-07T02:32:13",
+  "notebook": "PortFolio/V04_Final_COM_Lean_ROI_model_comparison.ipynb",
+  "source_notebook": "Notebooks/V07_COM_Lean_Method_4-Torch_XPU.ipynb",
+  "baseline_reference": "PortFolio/outputs/ldam_drw_model_comparison",
+  "comparison_scope": "V02 LDAM-DRW Transformer vs V04 final Transformer",
+  "input_description": "Final 127-feature ROI/COM/lean Transformer pipeline with training-only imbalance augmentation, LDAM-DRW, and Bed Exit-vs-Wandering auxiliary head",
+  "input_dim": 127,
+  "window_size": 30,
+  "step_size": 5,
+  "num_epochs": 50,
+  "representative_inference_mode": "raw_argmax",
+  "supplementary_bed_exit_threshold": 0.4,
+  "saved_files": {
+    "summary_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_model_comparison_summary.csv",
+    "portfolio_metrics_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_portfolio_metrics_wide.csv",
+    "class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_class_f1_long.csv",
+    "overall_metrics_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_overall_metrics_long.csv",
+    "training_history": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_training_history.csv",
+    "threshold_sweep": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_threshold_sweep.csv",
+    "inference_mode_comparison": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_inference_mode_comparison.csv",
+    "predictions": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_predictions.csv",
+    "comparison_class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\comparison_v02_v04_class_f1_long.csv",
+    "comparison_overall_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\comparison_v02_v04_overall_long.csv",
+    "comparison_metric_deltas": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\comparison_v02_v04_metric_deltas.csv",
+    "metadata": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\final_com_lean_roi_metadata.json",
+    "figure_dir": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\final_com_lean_roi_model_comparison\\figures"
+  }
+}

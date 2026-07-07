@@ -1,0 +1,13 @@
+﻿stage,model,class,f1_score
+V01 Dynamic 101 Features,LSTM,Normal(0),0.49206349206349204
+V01 Dynamic 101 Features,LSTM,Bed Exit(1),0.45794392523364486
+V01 Dynamic 101 Features,LSTM,Wandering(2),0.7602339181286549
+V01 Dynamic 101 Features,LSTM,Fall(3),0.9334402566158782
+V01 Dynamic 101 Features,ST-GCN,Normal(0),0.14893617021276595
+V01 Dynamic 101 Features,ST-GCN,Bed Exit(1),0.1606425702811245
+V01 Dynamic 101 Features,ST-GCN,Wandering(2),0.4579831932773109
+V01 Dynamic 101 Features,ST-GCN,Fall(3),0.7759562841530054
+V01 Dynamic 101 Features,Transformer,Normal(0),0.5785123966942148
+V01 Dynamic 101 Features,Transformer,Bed Exit(1),0.5967741935483871
+V01 Dynamic 101 Features,Transformer,Wandering(2),0.7396694214876033
+V01 Dynamic 101 Features,Transformer,Fall(3),0.9542902967121091

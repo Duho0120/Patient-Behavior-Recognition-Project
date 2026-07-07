@@ -1,0 +1,3 @@
+﻿stage,model,metric,score
+V04 Final ROI/COM/Lean (127 Features),Transformer,Accuracy,0.8961904761904762
+V04 Final ROI/COM/Lean (127 Features),Transformer,Macro F1,0.837973805771383

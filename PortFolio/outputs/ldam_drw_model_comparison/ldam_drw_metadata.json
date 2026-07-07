@@ -1,0 +1,67 @@
+{
+  "experiment_name": "V02_LDAM_DRW_model_comparison",
+  "stage": "ldam_drw_after_v01_ce",
+  "created_at": "2026-07-01T17:24:36",
+  "notebook": "PortFolio/V02_LDAM_DRW_model_comparison.ipynb",
+  "baseline_reference": "PortFolio/outputs/dynamic_feature_model_comparison",
+  "input_description": "Same 101 dynamic/physical skeleton features as V01; LDAM-DRW main classification loss without auxiliary supervision",
+  "raw_feature_dim": 51,
+  "dynamic_feature_dim": 50,
+  "input_dim": 101,
+  "window_size": 30,
+  "step_size": 5,
+  "num_epochs": 30,
+  "num_classes": 4,
+  "class_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "label_names": {
+    "0": "Normal",
+    "1": "Bed Exit",
+    "2": "Wandering",
+    "3": "Fall"
+  },
+  "model_order": [
+    "TCN",
+    "CTR-GCN",
+    "SkateFormer"
+  ],
+  "cls_num_list": [
+    199,
+    384,
+    1135,
+    1657
+  ],
+  "data_dirs": [
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C1",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C2",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C3",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_fall_C4",
+    "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\skeleton_data_normal_C3"
+  ],
+  "included_methods": [
+    "LDAM main classification loss with class-dependent margins",
+    "Deferred re-weighting after 75% of training"
+  ],
+  "excluded_methods": [
+    "ROI features",
+    "augmentation",
+    "auxiliary classification head"
+  ],
+  "saved_files": {
+    "summary_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_model_comparison_summary.csv",
+    "portfolio_metrics_wide": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_portfolio_metrics_wide.csv",
+    "class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_class_f1_long.csv",
+    "overall_metrics_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_overall_metrics_long.csv",
+    "training_history": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_training_history.csv",
+    "class_counts": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_class_counts.csv",
+    "predictions": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\ldam_drw_predictions.csv",
+    "comparison_class_f1_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\comparison_v01_v02_class_f1_long.csv",
+    "comparison_overall_long": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\comparison_v01_v02_overall_long.csv",
+    "comparison_metric_deltas": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\outputs\\ldam_drw_model_comparison\\comparison_v01_v02_metric_deltas.csv",
+    "figure_dir": "c:\\Users\\ASUS\\Desktop\\제로베이스\\딥러닝 프로젝트\\PortFolio\\Other_Models\\outputs\\ldam_drw_model_comparison\\figures"
+  }
+}

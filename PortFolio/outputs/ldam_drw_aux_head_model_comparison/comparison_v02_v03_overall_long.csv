@@ -1,0 +1,5 @@
+﻿stage,model,metric,score
+V02 CE+AuxHead,Transformer,Accuracy,0.8304761904761905
+V02 CE+AuxHead,Transformer,Macro F1,0.6941999711607253
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Accuracy,0.8685714285714285
+V03 ROI 121 + LDAM-DRW+AuxHead,Transformer,Macro F1,0.7946557415356558

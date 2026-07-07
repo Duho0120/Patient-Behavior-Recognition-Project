@@ -1,0 +1,3 @@
+﻿model,metric,score,stage
+Transformer,Accuracy,0.8961904761904762,V04 Final 127 + ROI/COM/Lean
+Transformer,Macro F1,0.837973805771383,V04 Final 127 + ROI/COM/Lean

@@ -1,0 +1,3 @@
+﻿model,metric,score,stage
+Transformer,Accuracy,0.8685714285714285,V03 ROI 121 + LDAM-DRW+AuxHead
+Transformer,Macro F1,0.7946557415356558,V03 ROI 121 + LDAM-DRW+AuxHead

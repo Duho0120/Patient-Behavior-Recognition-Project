@@ -1,0 +1,3 @@
+﻿model,metric,score,stage
+Residual ST-GCN + Temporal Transformer,Accuracy,0.8552380952380952,V05 Residual ST-GCN + Temporal Transformer
+Residual ST-GCN + Temporal Transformer,Macro F1,0.7698946533256932,V05 Residual ST-GCN + Temporal Transformer
